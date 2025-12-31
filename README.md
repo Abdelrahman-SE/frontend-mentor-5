@@ -51,5 +51,5 @@ The main goal of this challenge is to practice **responsive layouts**, **typogra
 
 ## Links
 
-- Live Site: (add your live demo link here)
-- Repository: (add GitHub repo link here)
+- Live Site: https://abdelrahman-se.github.io/frontend-mentor-5/
+- Repository: https://github.com/Abdelrahman-SE/frontend-mentor-5.git
